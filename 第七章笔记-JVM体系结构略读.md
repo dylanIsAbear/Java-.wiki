@@ -20,35 +20,35 @@
 
 * 一个JVM执行引擎运行的例子：
 执行代码：
-public static void main(String args[]){
-    int a = 1;
-    int b = 2;
-    int c = (a+b)*10;
-}
+    public static void main(String args[]){
+        int a = 1;
+        int b = 2;
+        int c = (a+b)*10;
+    }
 
 经过编译后的class指令码：   
 
-偏移量  指令     
-0     iconst_1    常数1入栈
-1     istore_1    将栈顶元素移入本地变量1存储
-2     iconst_2    常数2入栈
-3     istore_2    将栈顶元素移入本地变量2存储
-4     iload_1     本地变量1入栈
-5     iload_2     本地变量2入栈
-6     iadd        栈顶弹出两个元素相加
-7     bipush 10   将10入栈
-9     imul        将栈顶两个元素相除
-10    istore_3    将栈顶两个元素给本地变量3储存
-11    return      返回
+    偏移量  指令     
+    0     iconst_1    常数1入栈
+    1     istore_1    将栈顶元素移入本地变量1存储
+    2     iconst_2    常数2入栈
+    3     istore_2    将栈顶元素移入本地变量2存储
+    4     iload_1     本地变量1入栈
+    5     iload_2     本地变量2入栈
+    6     iadd        栈顶弹出两个元素相加
+    7     bipush 10   将10入栈
+    9     imul        将栈顶两个元素相除
+    10    istore_3    将栈顶两个元素给本地变量3储存
+    11    return      返回
 
 ### JVM方法调用栈
 
 * JVM方法有两种调用：Java方法调用和本地方法调用
 调用Java方法在字节码中如下：
 
-偏移量
+    偏移量
 
-6:     invokestatic  #2      调用一个static的方法
+    6:     invokestatic  #2      调用一个static的方法
 
 
 ### 总结
