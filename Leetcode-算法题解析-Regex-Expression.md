@@ -20,7 +20,7 @@ Explanation: "a" does not match the entire string "aa".
 ## 分析
 有两种特殊情况：'*' 和 '.'
 
-## 迭代算法：
+## 递归算法：
 
 
     class Solution {
