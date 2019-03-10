@@ -38,4 +38,6 @@ Note: You may not slant the container and n is at least 2.
 
 ## 解析
 
+通过挪动两个指针来匹配一个最大的矩阵，一次循环可以挪动两根指针，所以复杂度是O(n)，很巧妙的方法！
+
 
